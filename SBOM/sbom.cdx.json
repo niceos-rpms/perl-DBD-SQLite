@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/dist/DBD-SQLite"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-DBD-SQLite",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-DBD-SQLite"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.76-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f89657fe1004bd8aa3ac6a7c6432260fc47c90cc6e99d538ca1f87bb8cfeac40"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3771e482364e33ca58decd8d3c8f34c5a89ce6b5ebafaef17c2977710d887247"
+        }
+      ],
+      "purl": "pkg:rpm/perl-DBD-SQLite@1.76-1",
+      "type": "library",
+      "version": "1.76-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0a33a7a935be63371071dbe600cfaefa67cd971b67580a917bbf6ebaf723c584"
+        }
+      ],
+      "name": "DBD-SQLite-1.76.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/DBD-SQLite-1.76.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "DBD-SQLite-1.76.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "29c7a940ad9e49592193958fcabd71dc106c9120724e558af57f53fe53a4f9f4"
+        }
+      ],
+      "name": "use-system-sqlite.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/perl-DBD-SQLite/use-system-sqlite.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "use-system-sqlite.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/dist/DBD-SQLite"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-DBD-SQLite",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-DBD-SQLite"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.76-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f89657fe1004bd8aa3ac6a7c6432260fc47c90cc6e99d538ca1f87bb8cfeac40"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3771e482364e33ca58decd8d3c8f34c5a89ce6b5ebafaef17c2977710d887247"
+        }
+      ],
+      "purl": "pkg:rpm/perl-DBD-SQLite@1.76-1",
+      "type": "library",
+      "version": "1.76-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

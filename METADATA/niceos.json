@@ -1,0 +1,115 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-dbd-sqlite:perl-dbd-sqlite:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl-DBI",
+      "sqlite-devel"
+    ],
+    "Requires": [
+      "perl",
+      "perl-DBI",
+      "sqlite-libs"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-DBD-SQLite@1.76-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3771e482364e33ca58decd8d3c8f34c5a89ce6b5ebafaef17c2977710d887247",
+  "metadata_format": 2,
+  "package_dir": "perl-DBD-SQLite",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-DBD-SQLite.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "DBD-SQLite-1.76.tar.gz",
+        "gost12": "58bc692f0461c72a51d1695f3e2dac2cfa3b81fa1aa6700b604977607893bc37",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "DBD-SQLite-1.76.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/DBD-SQLite-1.76.tar.gz",
+        "sha256": "0a33a7a935be63371071dbe600cfaefa67cd971b67580a917bbf6ebaf723c584",
+        "size": 2747259,
+        "token": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/DBD-SQLite-1.76.tar.gz",
+        "wanted": "DBD-SQLite-1.76.tar.gz"
+      },
+      {
+        "dst_name": "use-system-sqlite.patch",
+        "gost12": "05d17afbe7a7a839d8e72faa7ea2c92795d3a6a5334a8dcc5388a1c6ab667df9",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "use-system-sqlite.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/perl-DBD-SQLite/use-system-sqlite.patch",
+        "sha256": "29c7a940ad9e49592193958fcabd71dc106c9120724e558af57f53fe53a4f9f4",
+        "size": 730,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/perl-DBD-SQLite/use-system-sqlite.patch",
+        "wanted": "use-system-sqlite.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.76-1",
+    "gost12": "e68b87eb35d3a4caa946a3e6c3dd7f9d3767b8afa5c6d025c4949433be6e621c",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-DBD-SQLite",
+    "preprocessed_sha256": "e3ffe3c60609d7bdf2d7502e4436ea2d7def194a003d25a8c12a13b9ddc8e610",
+    "release": "1",
+    "sha256": "f89657fe1004bd8aa3ac6a7c6432260fc47c90cc6e99d538ca1f87bb8cfeac40",
+    "summary": "Utility for working with SQLite databases in Perl",
+    "url": "https://metacpan.org/dist/DBD-SQLite",
+    "version": "1.76"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "raw.githubusercontent.com"
+    ]
+  }
+}
